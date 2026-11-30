@@ -54,7 +54,7 @@ if (video) {
     frame.controls = true;
     frame.preload = 'metadata';
     frame.playsInline = true;
-    frame.setAttribute('aria-label', 'Видео Frantz');
+    frame.setAttribute('aria-label', 'Видео Franz');
     frame.addEventListener('error', () => {
       frame.hidden = true;
       const fallback = document.createElement('a');
@@ -64,7 +64,7 @@ if (video) {
       frame.parentElement.append(fallback);
     }, { once: true });
   } else {
-    frame.title = 'Видео Frantz';
+    frame.title = 'Видео Franz';
     frame.loading = 'lazy';
     frame.allow = 'encrypted-media; picture-in-picture; fullscreen';
     frame.allowFullscreen = true;
@@ -88,7 +88,7 @@ if (video) {
   const dialog = document.createElement('dialog');
   dialog.className = 'video-dialog';
   dialog.classList.toggle('landscape', !video.vertical);
-  dialog.setAttribute('aria-label', 'Видео Frantz');
+  dialog.setAttribute('aria-label', 'Видео Franz');
   dialog.innerHTML = '<div class="video-dialog-content"><button type="button" class="video-close" aria-label="Закрыть видео">×</button><div class="video-dialog-screen"></div></div>';
   document.body.append(dialog);
   const screen = dialog.querySelector('.video-dialog-screen');
